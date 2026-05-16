@@ -1,0 +1,83 @@
+[
+  {
+    "id": "1",
+    "studentId": "1",
+    "studentName": "Grace Adhiambo",
+    "admissionNo": "SMA/2024/001",
+    "class": "Senior 4",
+    "level": "O-Level",
+    "term": 1,
+    "year": 2026,
+    "subject": "Mathematics",
+    "beginning": {
+      "aoi": [
+        { "name": "AOI 1: Number & Operations", "score": 2.0 },
+        { "name": "AOI 2: Algebra & Functions", "score": 1.5 },
+        { "name": "AOI 3: Geometry & Measurement", "score": 2.2 },
+        { "name": "AOI 4: Statistics & Probability", "score": 1.8 },
+        { "name": "AOI 5: Mathematical Reasoning", "score": 2.5 }
+      ],
+      "average": 2.0,
+      "comments": ""
+    },
+    "mid": {
+      "aoi": [
+        { "name": "AOI 1: Number & Operations", "score": 2.2 },
+        { "name": "AOI 2: Algebra & Functions", "score": 1.8 },
+        { "name": "AOI 3: Geometry & Measurement", "score": 2.5 },
+        { "name": "AOI 4: Statistics & Probability", "score": 2.0 },
+        { "name": "AOI 5: Mathematical Reasoning", "score": 2.7 }
+      ],
+      "average": 2.24,
+      "comments": ""
+    },
+    "endOfCycle": {
+      "aoi": [
+        { "name": "AOI 1: Number & Operations", "score": 2.5 },
+        { "name": "AOI 2: Algebra & Functions", "score": 2.0 },
+        { "name": "AOI 3: Geometry & Measurement", "score": 2.8 },
+        { "name": "AOI 4: Statistics & Probability", "score": 2.3 },
+        { "name": "AOI 5: Mathematical Reasoning", "score": 2.9 }
+      ],
+      "average": 2.5,
+      "examScore": 78,
+      "comments": "Consistent improvement across all competencies."
+    }
+  },
+  {
+    "id": "2",
+    "studentId": "2",
+    "studentName": "Brian Okello",
+    "admissionNo": "SMA/2024/002",
+    "class": "Senior 5",
+    "level": "A-Level",
+    "term": 1,
+    "year": 2026,
+    "subject": "Physics",
+    "beginning": {
+      "aoi": [
+        { "name": "AOI 1: Mechanics", "score": 2.0 },
+        { "name": "AOI 2: Waves & Optics", "score": 1.8 }
+      ],
+      "average": 1.9,
+      "comments": ""
+    },
+    "mid": {
+      "aoi": [
+        { "name": "AOI 1: Mechanics", "score": 2.3 },
+        { "name": "AOI 2: Waves & Optics", "score": 2.1 }
+      ],
+      "average": 2.2,
+      "comments": ""
+    },
+    "endOfCycle": {
+      "aoi": [
+        { "name": "AOI 1: Mechanics", "score": 2.6 },
+        { "name": "AOI 2: Waves & Optics", "score": 2.4 }
+      ],
+      "average": 2.5,
+      "examScore": 82,
+      "comments": "Strong practical application skills."
+    }
+  }
+]

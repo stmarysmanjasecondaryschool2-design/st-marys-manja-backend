@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1",
+    "day": "Monday",
+    "timeSlot": "8:00 AM - 8:40 AM",
+    "class": "Senior 1",
+    "level": "O-Level",
+    "subject": "Mathematics",
+    "teacherId": "1",
+    "teacherName": "John Mwangi",
+    "room": "Room A1"
+  },
+  {
+    "id": "2",
+    "day": "Monday",
+    "timeSlot": "8:40 AM - 9:20 AM",
+    "class": "Senior 1",
+    "level": "O-Level",
+    "subject": "English",
+    "teacherId": "2",
+    "teacherName": "Sarah Nakamya",
+    "room": "Room A2"
+  },
+  {
+    "id": "3",
+    "day": "Monday",
+    "timeSlot": "9:40 AM - 10:20 AM",
+    "class": "Senior 5",
+    "level": "A-Level",
+    "subject": "Physics",
+    "teacherId": "1",
+    "teacherName": "John Mwangi",
+    "room": "Science Lab"
+  },
+  {
+    "id": "4",
+    "day": "Tuesday",
+    "timeSlot": "8:00 AM - 8:40 AM",
+    "class": "Senior 3",
+    "level": "O-Level",
+    "subject": "Biology",
+    "teacherId": "2",
+    "teacherName": "Sarah Nakamya",
+    "room": "Science Lab"
+  }
+]

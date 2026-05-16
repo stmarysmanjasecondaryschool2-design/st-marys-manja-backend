@@ -1,0 +1,31 @@
+[
+  {
+    "id": "1",
+    "studentName": "Grace Adhiambo",
+    "admissionNo": "SMA/2024/001",
+    "class": "Senior 4",
+    "term": "1",
+    "year": 2026,
+    "studentType": "Day",
+    "isCandidate": true,
+    "feeStructure": {
+      "tuition": 600000,
+      "medical": 50000,
+      "laboratory": 100000,
+      "computer": 150000,
+      "entertainment": 30000,
+      "project": 80000,
+      "development": 100000,
+      "otherCharges": 20000,
+      "mockExam": 150000,
+      "UNEBRegistration": 200000
+    },
+    "payments": [
+      { "date": "2026-02-10", "amount": 800000, "receiptNo": "REC-001" },
+      { "date": "2026-03-05", "amount": 500000, "receiptNo": "REC-002" }
+    ],
+    "totalExpected": 1480000,
+    "totalPaid": 1300000,
+    "balance": 180000
+  }
+]

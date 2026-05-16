@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "name": "School Administrator",
+    "email": "admin@stmarys.com",
+    "password": "admin123",
+    "role": "admin"
+  },
+  {
+    "id": "2",
+    "name": "Headteacher",
+    "email": "head@stmarys.com",
+    "password": "head123",
+    "role": "headteacher"
+  },
+  {
+    "id": "3",
+    "name": "Grace Adhiambo",
+    "email": "student@stmarys.com",
+    "password": "student123",
+    "role": "student"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "1",
+    "title": "Term II Opening Date",
+    "message": "All students are expected to report on Monday, 25th May 2026. Boarders should arrive by 10:00 AM. Parents are reminded to clear any pending fee balances before reporting.",
+    "author": "Headteacher",
+    "targetRole": "All",
+    "priority": "High",
+    "datePosted": "2026-05-10",
+    "isActive": true,
+    "readBy": ["admin"]
+  },
+  {
+    "id": "2",
+    "title": "Staff Curriculum Briefing",
+    "message": "All teaching staff are required to attend a mandatory briefing on New Lower Secondary Curriculum updates this Friday at 3:00 PM in the main staff room.",
+    "author": "DOS",
+    "targetRole": "Teachers",
+    "priority": "Medium",
+    "datePosted": "2026-05-08",
+    "isActive": true,
+    "readBy": []
+  },
+  {
+    "id": "3",
+    "title": "Inter-House Sports Day",
+    "message": "Annual sports day will be held on Saturday, 13th June. All students must wear house colors. Parents are welcome to attend.",
+    "author": "Games Master",
+    "targetRole": "Students",
+    "priority": "Low",
+    "datePosted": "2026-05-05",
+    "isActive": false,
+    "readBy": ["admin", "teacher1", "student5"]
+  }
+]

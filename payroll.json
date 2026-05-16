@@ -1,0 +1,25 @@
+[
+  {
+    "id": "1",
+    "teacherName": "John Mwangi",
+    "month": "January",
+    "year": 2026,
+    "baseSalary": 800000,
+    "allowances": [
+      { "name": "Transport Allowance", "amount": 150000 },
+      { "name": "Housing Allowance", "amount": 100000 }
+    ],
+    "deductions": [
+      { "name": "NSSF", "amount": 80000 },
+      { "name": "PAYE", "amount": 50000 }
+    ],
+    "grossSalary": 1050000,
+    "totalAllowances": 250000,
+    "totalDeductions": 130000,
+    "netSalary": 920000,
+    "status": "Pending",
+    "initiatedBy": "Bursar",
+    "approvedBy": null,
+    "approvedDate": null
+  }
+]

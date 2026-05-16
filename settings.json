@@ -1,0 +1,143 @@
+{
+  "school": {
+    "name": "St Mary's Secondary School - Manja",
+    "motto": "We Strive For Excellency",
+    "logoUrl": "http://10.119.54.31:5000/uploads/school-badge.png",
+    "contactEmail": "stmarysmanjasecondaryschool2@gmail.com",
+    "contactPhone": "+256 700240640",
+    "address": "Manja Village,Ngereko Parish, Lwengo District."
+  },
+  "security": {
+    "sessionTimeoutMinutes": 60,
+    "requireStrongPasswords": true,
+    "enableTwoFactor": false,
+    "passwordExpiryDays": 90
+  },
+  "sharing": {
+    "appUrl": "http://localhost:5173",
+    "showQrCode": true
+  },
+  "gradingAOI": {
+    "description": "Activities of Integration (AOI) - Scored out of 3",
+    "maxScore": 3,
+    "scales": [
+      {
+        "identifier": "3",
+        "scoreMin": 2.5,
+        "scoreMax": 3,
+        "level": "Outstanding",
+        "description": "Most or all LO's achieved"
+      },
+      {
+        "identifier": "2",
+        "scoreMin": 1.5,
+        "scoreMax": 2.49,
+        "level": "Moderate",
+        "description": "Many LO's achieved"
+      },
+      {
+        "identifier": "1",
+        "scoreMin": 0.9,
+        "scoreMax": 1.49,
+        "level": "Basic",
+        "description": "Few LO's achieved"
+      },
+      {
+        "identifier": "0",
+        "scoreMin": 0,
+        "scoreMax": 0.89,
+        "level": "Not Achieved",
+        "description": "Learning outcomes not demonstrated"
+      }
+    ]
+  },
+  "gradingEndOfCycle": {
+    "description": "End of Cycle Assessment - Scored out of 100",
+    "maxScore": 100,
+    "scales": [
+      {
+        "scoreMin": 80,
+        "scoreMax": 100,
+        "grade": "1",
+        "identifier": "Distinction",
+        "description": "Excellent mastery"
+      },
+      {
+        "scoreMin": 70,
+        "scoreMax": 79,
+        "grade": "2",
+        "identifier": "Credit",
+        "description": "Good mastery"
+      },
+      {
+        "scoreMin": 60,
+        "scoreMax": 69,
+        "grade": "3",
+        "identifier": "Pass",
+        "description": "Satisfactory mastery"
+      },
+      {
+        "scoreMin": 50,
+        "scoreMax": 59,
+        "grade": "4",
+        "identifier": "Pass",
+        "description": "Basic mastery"
+      },
+      {
+        "scoreMin": 40,
+        "scoreMax": 49,
+        "grade": "5",
+        "identifier": "Fail",
+        "description": "Below competency"
+      },
+      {
+        "scoreMin": 30,
+        "scoreMax": 39,
+        "grade": "6",
+        "identifier": "Fail",
+        "description": "Poor performance"
+      },
+      {
+        "scoreMin": 20,
+        "scoreMax": 29,
+        "grade": "7",
+        "identifier": "Fail",
+        "description": "Very poor performance"
+      },
+      {
+        "scoreMin": 0,
+        "scoreMax": 19,
+        "grade": "8",
+        "identifier": "Fail",
+        "description": "Minimal/No performance"
+      },
+      {
+        "scoreMin": 0,
+        "scoreMax": 0,
+        "grade": "9",
+        "identifier": "Not Assessed",
+        "description": "Did not attempt"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "term": 1,
+      "name": "Term I",
+      "startDate": "2026-02-09",
+      "endDate": "2026-05-15"
+    },
+    {
+      "term": 2,
+      "name": "Term II",
+      "startDate": "2026-05-25",
+      "endDate": "2026-09-04"
+    },
+    {
+      "term": 3,
+      "name": "Term III",
+      "startDate": "2026-09-14",
+      "endDate": "2026-12-04"
+    }
+  ]
+}

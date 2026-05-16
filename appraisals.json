@@ -1,0 +1,130 @@
+[
+  {
+    "id": "1778897771823",
+    "dateSubmitted": "2026-05-16",
+    "status": "draft",
+    "teacherName": "School Administrator",
+    "term": "1",
+    "year": 2026,
+    "sections": [
+      {
+        "category": "Professional Conduct",
+        "targets": [
+          {
+            "id": "Professional Conduct-0",
+            "indicator": "Punctuality & Time Management",
+            "teacherScore": "B",
+            "teacherComment": "",
+            "dosScore": "",
+            "dosComment": "",
+            "htScore": "",
+            "htComment": ""
+          },
+          {
+            "id": "Professional Conduct-1",
+            "indicator": "Dress Code & Professionalism",
+            "teacherScore": "C",
+            "teacherComment": "",
+            "dosScore": "",
+            "dosComment": "",
+            "htScore": "",
+            "htComment": ""
+          },
+          {
+            "id": "Professional Conduct-2",
+            "indicator": "Attendance & Record Keeping",
+            "teacherScore": "A",
+            "teacherComment": "",
+            "dosScore": "",
+            "dosComment": "",
+            "htScore": "",
+            "htComment": ""
+          }
+        ]
+      },
+      {
+        "category": "Teaching & Learning",
+        "targets": [
+          {
+            "id": "Teaching & Learning-0",
+            "indicator": "Lesson Planning & Preparation",
+            "teacherScore": "A",
+            "teacherComment": "",
+            "dosScore": "",
+            "dosComment": "",
+            "htScore": "",
+            "htComment": ""
+          },
+          {
+            "id": "Teaching & Learning-1",
+            "indicator": "Classroom Management",
+            "teacherScore": "A",
+            "teacherComment": "",
+            "dosScore": "",
+            "dosComment": "",
+            "htScore": "",
+            "htComment": ""
+          },
+          {
+            "id": "Teaching & Learning-2",
+            "indicator": "Student Assessment & Feedback",
+            "teacherScore": "B",
+            "teacherComment": "",
+            "dosScore": "",
+            "dosComment": "",
+            "htScore": "",
+            "htComment": ""
+          },
+          {
+            "id": "Teaching & Learning-3",
+            "indicator": "Use of Teaching Resources",
+            "teacherScore": "D",
+            "teacherComment": "",
+            "dosScore": "",
+            "dosComment": "",
+            "htScore": "",
+            "htComment": ""
+          }
+        ]
+      },
+      {
+        "category": "Student Welfare",
+        "targets": [
+          {
+            "id": "Student Welfare-0",
+            "indicator": "Discipline Management",
+            "teacherScore": "B",
+            "teacherComment": "",
+            "dosScore": "",
+            "dosComment": "",
+            "htScore": "",
+            "htComment": ""
+          },
+          {
+            "id": "Student Welfare-1",
+            "indicator": "Extracurricular Involvement",
+            "teacherScore": "B",
+            "teacherComment": "",
+            "dosScore": "",
+            "dosComment": "",
+            "htScore": "",
+            "htComment": ""
+          },
+          {
+            "id": "Student Welfare-2",
+            "indicator": "Parent/Guardian Communication",
+            "teacherScore": "C",
+            "teacherComment": "",
+            "dosScore": "",
+            "dosComment": "",
+            "htScore": "",
+            "htComment": ""
+          }
+        ]
+      }
+    ],
+    "teacherOverallComment": "",
+    "dosOverallComment": "",
+    "htOverallComment": ""
+  }
+]

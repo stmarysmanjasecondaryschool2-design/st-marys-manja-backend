@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "firstName": "John",
+    "lastName": "Mwangi",
+    "gender": "Male",
+    "status": "Full-time",
+    "qualification": "Bachelor of Education (Arts)",
+    "subjects": "Mathematics, Physics",
+    "phone": "+256 774 123 456",
+    "email": "john.mwangi@stmarys-manja.ac.ke",
+    "teacherNumber": "TCH-001",
+    "employmentDate": "2018-09-01",
+    "photo": "https://ui-avatars.com/api/?name=John+Mwangi&background=3b82f6&color=fff"
+  },
+  {
+    "id": "2",
+    "firstName": "Sarah",
+    "lastName": "Nakamya",
+    "gender": "Female",
+    "status": "Part-time",
+    "qualification": "Diploma in Education",
+    "subjects": "English, Literature, Drama",
+    "phone": "+256 701 987 654",
+    "email": "",
+    "teacherNumber": "TCH-002",
+    "employmentDate": "2021-02-15",
+    "photo": "https://ui-avatars.com/api/?name=Sarah+Nakamya&background=ec4899&color=fff"
+  }
+]
